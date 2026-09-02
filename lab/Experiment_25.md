@@ -1,14 +1,21 @@
-# Experiment 25
+# Experiment 25: Wireframe for Android App Utilizing Background Services
 
 ## Aim
-To design and study Android app background services wireframe.
+Create a wireframe for an Android app that utilizes background services.
+
+## 🔗 Interactive Prototype Link
+[![Figma Prototype](https://img.shields.io/badge/Figma-Interactive_Prototype-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/make/liesotzkeEdiZrcFc29OXz/Untitled?t=7Er7xMz3bPVoUtPK-20&fullscreen=1)  
+👉 **[Open Figma Prototype (Wireframe for Android App Utilizing Background Services)](https://www.figma.com/make/liesotzkeEdiZrcFc29OXz/Untitled?t=7Er7xMz3bPVoUtPK-20&fullscreen=1)**
 
 ## Procedure
-As described in the lab manual.
+1. Open Figma and create a dedicated workspace frame for Experiment 25.
+2. Research and analyze the requirements for: *Wireframe for Android App Utilizing Background Services*.
+3. Create vector components, flowcharts, system architecture diagrams, and high-fidelity interface screens.
+4. Establish interactive prototype connections, hover interactions, screen transitions, and animations.
+5. Review the prototype execution in presentation view and share the project.
 
-## Design
-Reference image for the design:
-![Design](images/background_services_wireframe.png)
+## Design Prototype
+![Wireframe for Android App Utilizing Background Services](images/background_services_wireframe.png)
 
 ## Result
-Android app background services wireframe was designed and integrated successfully.
+Successfully designed, prototyped, and demonstrated the *Wireframe for Android App Utilizing Background Services* using Figma.

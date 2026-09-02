@@ -1,7 +1,11 @@
-# Experiment 2: UI Prototype for a Mobile Station
+# Experiment 2: User Interface Prototype for a Mobile Station
 
 ## Aim
-To create a user interface prototype for a mobile station using Figma, considering connectivity and convenience.
+Design a user interface prototype for a mobile station using Figma, considering connectivity and convenience.
+
+## 🔗 Interactive Prototype Link
+[![Figma Prototype](https://img.shields.io/badge/Figma-Interactive_Prototype-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/make/Gz3aiUBL6hVZZwrtVbtj35/Interactive-Cellular-System-Diagram?t=asE1lUhF85JNXpjm-20&fullscreen=1)  
+👉 **[Open Figma Prototype (User Interface Prototype for a Mobile Station)](https://www.figma.com/make/Gz3aiUBL6hVZZwrtVbtj35/Interactive-Cellular-System-Diagram?t=asE1lUhF85JNXpjm-20&fullscreen=1)**
 
 ## Procedure
 1. Open Figma and create a new file.
@@ -14,7 +18,7 @@ To create a user interface prototype for a mobile station using Figma, consideri
 8. Save and share the prototype link.
 
 ## Design Prototype
-![Mobile Station UI Figma Prototype](images/bus_booking_ui.png)
+![User Interface Prototype for a Mobile Station](images/bus_booking_ui.png)
 
 ## Result
-A user interface prototype for a mobile station using Figma, considering connectivity and convenience, is created and executed successfully.
+Successfully designed, prototyped, and demonstrated the *User Interface Prototype for a Mobile Station* using Figma.

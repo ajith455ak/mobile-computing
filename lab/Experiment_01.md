@@ -1,7 +1,11 @@
-# Experiment 1: Basic Cellular System Diagram
+# Experiment 1: Interactive Diagram of Basic Cellular System Components
 
 ## Aim
-To create an interactive diagram illustrating the components of a basic cellular system using Figma.
+Use Figma to create an interactive diagram illustrating the components of a basic cellular system.
+
+## 🔗 Interactive Prototype Link
+[![Figma Prototype](https://img.shields.io/badge/Figma-Interactive_Prototype-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/make/YjAMOXEgxxut1W9rjyr9ux/Interactive-Cellular-System-Diagram?t=QkwL5QvoqCWS2c9o-20&fullscreen=1)  
+👉 **[Open Figma Prototype (Interactive Diagram of Basic Cellular System Components)](https://www.figma.com/make/YjAMOXEgxxut1W9rjyr9ux/Interactive-Cellular-System-Diagram?t=QkwL5QvoqCWS2c9o-20&fullscreen=1)**
 
 ## Procedure
 1. Open Figma and create a new design file.
@@ -15,7 +19,7 @@ To create an interactive diagram illustrating the components of a basic cellular
 9. Save and share the design file.
 
 ## Design Prototype
-![Basic Cellular System Figma Prototype](images/cellular_system_diagram.png)
+![Interactive Diagram of Basic Cellular System Components](images/cellular_system_diagram.png)
 
 ## Result
-Hence, an interactive diagram illustrating the components of a basic cellular system using Figma is created and executed successfully.
+Successfully designed, prototyped, and demonstrated the *Interactive Diagram of Basic Cellular System Components* using Figma.
